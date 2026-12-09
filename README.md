@@ -26,6 +26,9 @@ stays up to date, then commit both.
 
 ## Hosting
 
-The site is set up for Vercel: import the `sanjohnts/joicy` GitHub repo there.
-`vercel.json` tells Vercel to install and build inside `my-react-app/` and serve
-`my-react-app/dist`. Every push to `main` then redeploys the site.
+The site is deployed on Vercel from the `sanjohnts/joicy` GitHub repo. The
+Vercel project's **Root Directory is `my-react-app`**, so the Vercel config lives
+in `my-react-app/vercel.json` (install with `npm ci`, build with
+`npm run build`, serve `dist`). Keep that setting as it is: unlike the Aneesha
+and Sanjohn sites, there is no `vercel.json` at the top of this repo. Every push
+to `main` redeploys the site.
