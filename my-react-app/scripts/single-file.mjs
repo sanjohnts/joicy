@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
-const out = resolve(root, '..', 'joicy-bdo-single-file.html')
+const out = resolve(root, '..', 'joycy-bdo-single-file.html')
 
 let html = readFileSync(join(dist, 'index.html'), 'utf8')
 const read = (href) => readFileSync(join(dist, href.replace(/^\//, '')), 'utf8')

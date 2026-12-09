@@ -15,14 +15,14 @@
 const name = 'e-Mithram'
 
 export const profile = {
-  name: 'Joicy',
-  firstName: 'Joicy', // used in greetings, e.g. "Hi Joicy"
+  name: 'Joycy Louis',
+  firstName: 'Joycy', // used in greetings, e.g. "Hi Joycy"
   role: 'Business Development Officer',
   company: name,
   location: 'Kerala', // TODO (optional): your town or district, e.g. "Kochi, Kerala"
 
   // Photo in the /public folder. Set to '' to show initials instead.
-  photo: '/joicy.jpg',
+  photo: '/joycy.jpg',
 
   headline: 'Start your own',
   headlineAccent: `${name} centre`,
@@ -30,12 +30,12 @@ export const profile = {
   // Malayalam line from the e-Mithram brochure:
   // "You too can start a business in your hometown, at the lowest investment."
   taglineMl: 'നിങ്ങൾക്കും തുടങ്ങാം നാട്ടിൽ ഒരു ബിസിനസ്, അതും ഏറ്റവും കുറഞ്ഞ മുതൽമുടക്കിൽ',
-  intro: `I’m Joicy, Business Development Officer at ${name}. Start a business with minimal investment, and I’ll guide you from the first call to opening day.`,
+  intro: `I’m Joycy Louis, Business Development Officer at ${name}. Start a business with minimal investment, and I’ll guide you from the first call to opening day.`,
 
   award: 'Franchise Kerala Award winner',
 }
 
-// The franchise brochure ("Brochure V3 joicy 2025.pdf", with Joicy's number on every page).
+// The franchise brochure ("Brochure V3 joicy 2025.pdf", with Joycy's number on every page).
 export const brochure = {
   url: '/e-mithram-brochure.pdf',
   fileName: 'e-Mithram-Franchise-Brochure.pdf',
@@ -49,7 +49,7 @@ export const brochure = {
 export const contact = {
   phone: '+91 96452 70444',
   whatsapp: '919645270444', // digits only, with country code
-  whatsappGreeting: `Hi Joicy, I’m interested in starting an ${name} centre.`,
+  whatsappGreeting: `Hi Joycy, I’m interested in starting an ${name} centre.`,
   email: '', // optional: add your email to show it on the site
   linkedin: '', // optional: add your LinkedIn profile link to show it on the site
 }
@@ -59,7 +59,7 @@ export const company = {
   centres: '2940+',
   summary: `${name} is a network of more than 2,940 customer service centres, supported by Kerala Startup Mission and the Government of India. In the past 10 years, ${name} has nurtured more than 2,940 successful entrepreneurs.`,
   office: ['DD Vyapar Bhavan', 'KP Vallon Rd, Kadavanthra', 'Kochi, Ernakulam 682020'],
-  // Office phone numbers and email are left off on purpose, so enquiries come to Joicy.
+  // Office phone numbers and email are left off on purpose, so enquiries come to Joycy.
   phones: [],
   email: '',
   website: 'https://emitram.com',
@@ -68,7 +68,7 @@ export const company = {
 
 export const about = {
   kicker: 'Meet your franchise guide',
-  title: ['Hello, I’m', 'Joicy'],
+  title: ['Hello, I’m', 'Joycy'],
   // TODO (optional): adjust these in your own words.
   paragraphs: [
     `I’m the person you talk to when you’re thinking about opening an ${name} centre. I explain how the franchise works, help you choose the right location, take you through the paperwork, and stay in touch after you open.`,
